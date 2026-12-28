@@ -1,11 +1,11 @@
 # Contributing
 
 This repository contains exactly **one** agent skill:
-**Schema-First Data Cleaning**. It is day 4 of a daily series —
+**Schema-First Data Cleaning**. It is part of a daily series —
 one new repository + one new skill every day, with no duplicates.
 The full series registry lives in
 [`catalog.json`](https://github.com/baron23324458/agent-skills-daily/blob/main/catalog.json)
-in the day-1 repository.
+in the agent-skills-daily repository.
 
 ## Improving This Skill
 
