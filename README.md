@@ -4,7 +4,7 @@
 
 ### An AI agent skill for cleaning messy tables without silently losing data.
 
-[![Agent Skill](https://img.shields.io/badge/agent_skill-004-blueviolet?style=for-the-badge)](skills/004-schema-first-data-cleaning/SKILL.md)
+[![Agent Skill](https://img.shields.io/badge/agent_skill-schema_first_data_cleaning-blueviolet?style=for-the-badge)](skills/schema-first-data-cleaning/SKILL.md)
 [![Category](https://img.shields.io/badge/category-data-success?style=for-the-badge)](#what-this-skill-does)
 [![Series](https://img.shields.io/badge/series-1_repo_1_skill-orange?style=for-the-badge)](#the-daily-series)
 [![Last Commit](https://img.shields.io/github/last-commit/baron23324458/agent-skill-schema-first-data-cleaning?style=for-the-badge&color=orange)](https://github.com/baron23324458/agent-skill-schema-first-data-cleaning/commits/main)
@@ -34,7 +34,7 @@ analysis, import, or charting.
 
 ## 🚀 How to Use
 
-1. Open [`skills/004-schema-first-data-cleaning/SKILL.md`](skills/004-schema-first-data-cleaning/SKILL.md).
+1. Open [`skills/schema-first-data-cleaning/SKILL.md`](skills/schema-first-data-cleaning/SKILL.md).
 2. Drop that folder into your agent's skills directory, **or** paste the
    `SKILL.md` contents into your agent's instructions/context.
 3. Ask for a cleanup — triggers include *"clean this data"*, *"fix this
@@ -51,11 +51,11 @@ analysis, import, or charting.
 7. **Deliver** the cleaned table with its change log.
 
 Full instructions, guardrails, examples, and the quality checklist live in
-[`SKILL.md`](skills/004-schema-first-data-cleaning/SKILL.md).
+[`SKILL.md`](skills/schema-first-data-cleaning/SKILL.md).
 
 ## 🗓️ The Daily Series
 
-This repository is **day 4** of a daily series by
+This repository is part of a daily series by
 [@baron23324458](https://github.com/baron23324458):
 
 > **One new repository + one new agent skill, every day. No duplicates.**
@@ -63,14 +63,14 @@ This repository is **day 4** of a daily series by
 Each skill gets its own repository so it can be starred, forked, and used
 independently. The series registry lives in
 [`catalog.json`](https://github.com/baron23324458/agent-skills-daily/blob/main/catalog.json)
-in the day-1 repository, so no skill is ever repeated.
+in the agent-skills-daily repository, so no skill is ever repeated.
 
-| Day | Date | Skill | Repository |
-|-----|------|-------|------------|
-| 001 | 2026-12-22 | Evidence-First Research | [agent-skills-daily](https://github.com/baron23324458/agent-skills-daily) |
-| 002 | 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
-| 003 | 2026-12-24 | Audience-First Drafting | [agent-skill-audience-first-drafting](https://github.com/baron23324458/agent-skill-audience-first-drafting) |
-| 004 | 2026-12-27 | Schema-First Data Cleaning | This repo |
+| Date | Skill | Repository |
+|------|-------|------------|
+| 2026-12-22 | Evidence-First Research | [agent-skills-daily](https://github.com/baron23324458/agent-skills-daily) |
+| 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
+| 2026-12-24 | Audience-First Drafting | [agent-skill-audience-first-drafting](https://github.com/baron23324458/agent-skill-audience-first-drafting) |
+| 2026-12-27 | Schema-First Data Cleaning | This repo |
 
 ## 🤝 Contributing
 
